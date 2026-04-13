@@ -1,4 +1,4 @@
-# Credit-Risk-Prediction Using Machine Learning (Accuracy: 97%)
+# Credit-Risk-Prediction Using Machine Learning (Model built in CORIZO)
 
 Credit risk assessment is a critical task for financial institutions, helping them evaluate the likelihood of default among potential borrowers. In this project, we apply machine learning techniques—specifically Logistic Regression, XGBoost, and other algorithms—on the American Express dataset to predict credit card defaults. Our objective is to determine the most effective model for this task and identify key predictors of credit risk.
 
